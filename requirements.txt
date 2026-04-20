@@ -1,0 +1,16 @@
+# CleanSweep — Python dependencies
+# All imports are from the Python standard library.
+# No third-party packages are required.
+#
+# Minimum Python version: 3.10
+# (uses match statements indirectly via typing.Final and | union types)
+#
+# Standard library modules used:
+#   tkinter       — GUI framework
+#   pathlib       — File system paths
+#   shutil        — File move/copy operations
+#   logging       — Application logging
+#   threading     — Background worker threads
+#   os, sys       — Path setup and platform utilities
+#   typing        — Type hints (Final, Optional, Callable)
+#   ctypes        — High-DPI awareness on Windows (optional)

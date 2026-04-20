@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Credentials / config
+.env
+config.ini
+auth_state*.json
+*.xlsx
+
+# Logs
+logs/
+*.log
+
+# Dev tooling
+.claude/
